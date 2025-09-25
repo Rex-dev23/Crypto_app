@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>346</width>
+    <height>485</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>AddTranzaction</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QWidget" name="widget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>351</width>
+      <height>441</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(255, 255, 255);</string>
+    </property>
+    <widget class="QLineEdit" name="lineEdit">
+     <property name="geometry">
+      <rect>
+       <x>90</x>
+       <y>180</y>
+       <width>161</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">
+QLineEdit {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 5px;                    /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 18px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QLineEdit:focus {
+    border: 1px solid #0078d7;       /* Цвет рамки при фокусе */
+    background-color: #fff;          /* Цвет фона при фокусе */
+}
+
+QLineEdit::placeholder {
+    color: #888;                     /* Цвет текста подсказки */
+    font-style: italic;              /* Курсив для текста подсказки */
+}
+</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="lineEdit_2">
+     <property name="geometry">
+      <rect>
+       <x>90</x>
+       <y>290</y>
+       <width>161</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">
+QLineEdit {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 5px;                    /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 14px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QLineEdit:focus {
+    border: 1px solid #0078d7;       /* Цвет рамки при фокусе */
+    background-color: #fff;          /* Цвет фона при фокусе */
+}
+
+QLineEdit::placeholder {
+    color: #888;                     /* Цвет текста подсказки */
+    font-style: italic;              /* Курсив для текста подсказки */
+}
+</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>370</y>
+       <width>101</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 5px 10px;               /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 14px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QPushButton:hover {
+    border: 1px solid #0078d7;       /* Цвет рамки при наведении */
+    background-color: #e6f0ff;       /* Цвет фона при наведении */
+}
+
+QPushButton:pressed {
+    border: 1px solid #005bb5;       /* Цвет рамки при нажатии */
+    background-color: #cce0ff;       /* Цвет фона при нажатии */
+}
+
+QPushButton:disabled {
+    border: 1px solid #aaa;          /* Цвет рамки при отключенной кнопке */
+    background-color: #f0f0f0;       /* Цвет фона при отключенной кнопке */
+    color: #888;                     /* Цвет текста при отключенной кнопке */
+}
+</string>
+     </property>
+     <property name="text">
+      <string>Добавь</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="comboBox">
+     <property name="geometry">
+      <rect>
+       <x>90</x>
+       <y>90</y>
+       <width>151</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>-1</pointsize>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QComboBox {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 8px 10px;               /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 16px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QComboBox:hover {
+    border: 1px solid #0078d7;       /* Цвет рамки при наведении */
+    background-color: #e6f0ff;       /* Цвет фона при наведении */
+}
+
+QComboBox:pressed {
+    border: 1px solid #005bb5;       /* Цвет рамки при нажатии */
+    background-color: #cce0ff;       /* Цвет фона при нажатии */
+}
+
+QComboBox:disabled {
+    border: 1px solid #aaa;          /* Цвет рамки при отключенной кнопке */
+    background-color: #f0f0f0;       /* Цвет фона при отключенной кнопке */
+    color: #888;                     /* Цвет текста при отключенной кнопке */
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 25px;                    /* Ширина стрелки выпадающего списка */
+    border-left: 1px solid #ccc;    /* Линия слева от стрелки */
+}
+
+QComboBox::down-arrow {
+    image: url(down_arrow_icon.png); /* Иконка стрелки выпадающего списка */
+}
+
+QComboBox QAbstractItemView {
+    border: 1px solid #ccc;         /* Цвет рамки выпадающего списка */
+    background-color: #fff;         /* Цвет фона выпадающего списка */
+    selection-background-color: #e6f0ff; /* Цвет фона выбранного элемента */
+    selection-color: #333;          /* Цвет текста выбранного элемента */
+    font-size: 16px;                /* Размер шрифта элементов списка */
+}
+</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>50</y>
+       <width>81</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>Монета</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry">
+      <rect>
+       <x>140</x>
+       <y>140</y>
+       <width>81</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>Цена</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_3">
+     <property name="geometry">
+      <rect>
+       <x>120</x>
+       <y>240</y>
+       <width>101</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>12</pointsize>
+      </font>
+     </property>
+     <property name="text">
+      <string>Колличество</string>
+     </property>
+    </widget>
+    <widget class="QRadioButton" name="radioButtonBuy">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>10</y>
+       <width>83</width>
+       <height>18</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Sell</string>
+     </property>
+    </widget>
+    <widget class="QRadioButton" name="radioButtonSell">
+     <property name="geometry">
+      <rect>
+       <x>80</x>
+       <y>10</y>
+       <width>83</width>
+       <height>18</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Buy</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>346</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

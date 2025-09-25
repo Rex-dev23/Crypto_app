@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Registration</class>
+ <widget class="QMainWindow" name="Registration">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>363</width>
+    <height>606</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Registration</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QWidget" name="widget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>-40</x>
+      <y>0</y>
+      <width>451</width>
+      <height>561</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(255, 255, 255);</string>
+    </property>
+    <widget class="QWidget" name="widget_2" native="true">
+     <property name="geometry">
+      <rect>
+       <x>50</x>
+       <y>30</y>
+       <width>351</width>
+       <height>491</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: rgba(245, 245, 245, 245);
+border-radius: 15px;</string>
+     </property>
+     <widget class="QWidget" name="widget_3" native="true">
+      <property name="geometry">
+       <rect>
+        <x>40</x>
+        <y>50</y>
+        <width>261</width>
+        <height>381</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: rgba(225, 225, 225, 225);</string>
+      </property>
+      <widget class="QLabel" name="label">
+       <property name="geometry">
+        <rect>
+         <x>60</x>
+         <y>10</y>
+         <width>161</width>
+         <height>71</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <family>Segoe UI Variable Small Semibol</family>
+         <pointsize>17</pointsize>
+        </font>
+       </property>
+       <property name="text">
+        <string>Регестрация</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>80</y>
+         <width>171</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>-1</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">
+QLineEdit {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 5px;                    /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 18px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QLineEdit:focus {
+    border: 1px solid #0078d7;       /* Цвет рамки при фокусе */
+    background-color: #fff;          /* Цвет фона при фокусе */
+}
+
+QLineEdit::placeholder {
+    color: #888;                     /* Цвет текста подсказки */
+    font-style: italic;              /* Курсив для текста подсказки */
+}
+</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="placeholderText">
+        <string>Введите имя</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_2">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>130</y>
+         <width>171</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>-1</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">
+QLineEdit {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 5px;                    /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 18px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QLineEdit:focus {
+    border: 1px solid #0078d7;       /* Цвет рамки при фокусе */
+    background-color: #fff;          /* Цвет фона при фокусе */
+}
+
+QLineEdit::placeholder {
+    color: #888;                     /* Цвет текста подсказки */
+    font-style: italic;              /* Курсив для текста подсказки */
+}
+</string>
+       </property>
+       <property name="echoMode">
+        <enum>QLineEdit::Normal</enum>
+       </property>
+       <property name="placeholderText">
+        <string>Введите фамилие</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushButton">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>290</y>
+         <width>171</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>-1</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 5px 10px;               /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 14px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QPushButton:hover {
+    border: 1px solid #0078d7;       /* Цвет рамки при наведении */
+    background-color: #e6f0ff;       /* Цвет фона при наведении */
+}
+
+QPushButton:pressed {
+    border: 1px solid #005bb5;       /* Цвет рамки при нажатии */
+    background-color: #cce0ff;       /* Цвет фона при нажатии */
+}
+
+QPushButton:disabled {
+    border: 1px solid #aaa;          /* Цвет рамки при отключенной кнопке */
+    background-color: #f0f0f0;       /* Цвет фона при отключенной кнопке */
+    color: #888;                     /* Цвет текста при отключенной кнопке */
+}
+</string>
+       </property>
+       <property name="text">
+        <string>Регестрация</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_3">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>180</y>
+         <width>171</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>-1</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">
+QLineEdit {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 5px;                    /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 18px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QLineEdit:focus {
+    border: 1px solid #0078d7;       /* Цвет рамки при фокусе */
+    background-color: #fff;          /* Цвет фона при фокусе */
+}
+
+QLineEdit::placeholder {
+    color: #888;                     /* Цвет текста подсказки */
+    font-style: italic;              /* Курсив для текста подсказки */
+}
+</string>
+       </property>
+       <property name="echoMode">
+        <enum>QLineEdit::Normal</enum>
+       </property>
+       <property name="placeholderText">
+        <string>Введите email</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_4">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>230</y>
+         <width>171</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>-1</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">
+QLineEdit {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 5px;                    /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 18px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QLineEdit:focus {
+    border: 1px solid #0078d7;       /* Цвет рамки при фокусе */
+    background-color: #fff;          /* Цвет фона при фокусе */
+}
+
+QLineEdit::placeholder {
+    color: #888;                     /* Цвет текста подсказки */
+    font-style: italic;              /* Курсив для текста подсказки */
+}
+</string>
+       </property>
+       <property name="echoMode">
+        <enum>QLineEdit::Password</enum>
+       </property>
+       <property name="placeholderText">
+        <string>Введите пароль</string>
+       </property>
+      </widget>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>363</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

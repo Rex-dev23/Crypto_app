@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>589</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QScrollArea" name="scrollArea">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>791</width>
+      <height>571</height>
+     </rect>
+    </property>
+    <property name="widgetResizable">
+     <bool>true</bool>
+    </property>
+    <widget class="QWidget" name="scrollAreaWidgetContents_3">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>789</width>
+       <height>569</height>
+      </rect>
+     </property>
+     <widget class="QWidget" name="widget" native="true">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>791</width>
+        <height>551</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <kerning>true</kerning>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(255, 255, 255);
+border-radius: 10px;</string>
+      </property>
+      <widget class="QWidget" name="widget_2" native="true">
+       <property name="geometry">
+        <rect>
+         <x>40</x>
+         <y>10</y>
+         <width>401</width>
+         <height>121</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QWidget {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 10px;             /* Радиус закругления углов */
+    padding: 10px;                   /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 14px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+
+
+
+QWidget:disabled {
+    background-color: #f0f0f0;       /* Цвет фона при отключенном виджете */
+    color: #888;                     /* Цвет текста при отключенном виджете */
+}
+</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushButton">
+       <property name="geometry">
+        <rect>
+         <x>170</x>
+         <y>142</y>
+         <width>151</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 5px 10px;               /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 14px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QPushButton:hover {
+    border: 1px solid #0078d7;       /* Цвет рамки при наведении */
+    background-color: #e6f0ff;       /* Цвет фона при наведении */
+}
+
+QPushButton:pressed {
+    border: 1px solid #005bb5;       /* Цвет рамки при нажатии */
+    background-color: #cce0ff;       /* Цвет фона при нажатии */
+}
+
+QPushButton:disabled {
+    border: 1px solid #aaa;          /* Цвет рамки при отключенной кнопке */
+    background-color: #f0f0f0;       /* Цвет фона при отключенной кнопке */
+    color: #888;                     /* Цвет текста при отключенной кнопке */
+}
+</string>
+       </property>
+       <property name="text">
+        <string>Обновить данные</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushButton_2">
+       <property name="geometry">
+        <rect>
+         <x>520</x>
+         <y>10</y>
+         <width>181</width>
+         <height>51</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 5px 10px;               /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 14px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QPushButton:hover {
+    border: 1px solid #0078d7;       /* Цвет рамки при наведении */
+    background-color: #e6f0ff;       /* Цвет фона при наведении */
+}
+
+QPushButton:pressed {
+    border: 1px solid #005bb5;       /* Цвет рамки при нажатии */
+    background-color: #cce0ff;       /* Цвет фона при нажатии */
+}
+
+QPushButton:disabled {
+    border: 1px solid #aaa;          /* Цвет рамки при отключенной кнопке */
+    background-color: #f0f0f0;       /* Цвет фона при отключенной кнопке */
+    color: #888;                     /* Цвет текста при отключенной кнопке */
+}
+</string>
+       </property>
+       <property name="text">
+        <string>Добавить транзакцию</string>
+       </property>
+      </widget>
+      <widget class="QScrollArea" name="scrollArea_2">
+       <property name="geometry">
+        <rect>
+         <x>30</x>
+         <y>180</y>
+         <width>721</width>
+         <height>331</height>
+        </rect>
+       </property>
+       <property name="widgetResizable">
+        <bool>true</bool>
+       </property>
+       <widget class="QWidget" name="scrollAreaWidgetContents">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>0</y>
+          <width>721</width>
+          <height>331</height>
+         </rect>
+        </property>
+        <widget class="QWidget" name="widget_3" native="true">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>0</y>
+           <width>721</width>
+           <height>331</height>
+          </rect>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: rgba(225, 225, 225, 225);</string>
+         </property>
+         <widget class="QScrollArea" name="scrollArea_3">
+          <property name="geometry">
+           <rect>
+            <x>-140</x>
+            <y>-180</y>
+            <width>911</width>
+            <height>471</height>
+           </rect>
+          </property>
+          <property name="widgetResizable">
+           <bool>true</bool>
+          </property>
+          <widget class="QWidget" name="scrollAreaWidgetContents_2">
+           <property name="geometry">
+            <rect>
+             <x>0</x>
+             <y>0</y>
+             <width>911</width>
+             <height>471</height>
+            </rect>
+           </property>
+           <widget class="QWidget" name="widget_4" native="true">
+            <property name="geometry">
+             <rect>
+              <x>10</x>
+              <y>20</y>
+              <width>891</width>
+              <height>80</height>
+             </rect>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color: rgba(200, 200, 200, 200);
+border-radius: 10px;</string>
+            </property>
+           </widget>
+          </widget>
+         </widget>
+        </widget>
+       </widget>
+      </widget>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

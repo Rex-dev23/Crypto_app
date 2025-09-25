@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>913</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Tranzaction</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QWidget" name="widget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>-10</x>
+      <y>0</y>
+      <width>921</width>
+      <height>561</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(255, 255, 255);</string>
+    </property>
+    <widget class="QComboBox" name="comboBox">
+     <property name="geometry">
+      <rect>
+       <x>40</x>
+       <y>20</y>
+       <width>141</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QComboBox {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 8px 10px;               /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 16px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QComboBox:hover {
+    border: 1px solid #0078d7;       /* Цвет рамки при наведении */
+    background-color: #e6f0ff;       /* Цвет фона при наведении */
+}
+
+QComboBox:pressed {
+    border: 1px solid #005bb5;       /* Цвет рамки при нажатии */
+    background-color: #cce0ff;       /* Цвет фона при нажатии */
+}
+
+QComboBox:disabled {
+    border: 1px solid #aaa;          /* Цвет рамки при отключенной кнопке */
+    background-color: #f0f0f0;       /* Цвет фона при отключенной кнопке */
+    color: #888;                     /* Цвет текста при отключенной кнопке */
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 25px;                    /* Ширина стрелки выпадающего списка */
+    border-left: 1px solid #ccc;    /* Линия слева от стрелки */
+}
+
+QComboBox::down-arrow {
+    image: url(down_arrow_icon.png); /* Иконка стрелки выпадающего списка */
+}
+
+QComboBox QAbstractItemView {
+    border: 1px solid #ccc;         /* Цвет рамки выпадающего списка */
+    background-color: #fff;         /* Цвет фона выпадающего списка */
+    selection-background-color: #e6f0ff; /* Цвет фона выбранного элемента */
+    selection-color: #333;          /* Цвет текста выбранного элемента */
+    font-size: 16px;                /* Размер шрифта элементов списка */
+}
+</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="comboBox_2">
+     <property name="geometry">
+      <rect>
+       <x>290</x>
+       <y>20</y>
+       <width>161</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QComboBox {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 8px 10px;               /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 16px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QComboBox:hover {
+    border: 1px solid #0078d7;       /* Цвет рамки при наведении */
+    background-color: #e6f0ff;       /* Цвет фона при наведении */
+}
+
+QComboBox:pressed {
+    border: 1px solid #005bb5;       /* Цвет рамки при нажатии */
+    background-color: #cce0ff;       /* Цвет фона при нажатии */
+}
+
+QComboBox:disabled {
+    border: 1px solid #aaa;          /* Цвет рамки при отключенной кнопке */
+    background-color: #f0f0f0;       /* Цвет фона при отключенной кнопке */
+    color: #888;                     /* Цвет текста при отключенной кнопке */
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 25px;                    /* Ширина стрелки выпадающего списка */
+    border-left: 1px solid #ccc;    /* Линия слева от стрелки */
+}
+
+QComboBox::down-arrow {
+    image: url(down_arrow_icon.png); /* Иконка стрелки выпадающего списка */
+}
+
+QComboBox QAbstractItemView {
+    border: 1px solid #ccc;         /* Цвет рамки выпадающего списка */
+    background-color: #fff;         /* Цвет фона выпадающего списка */
+    selection-background-color: #e6f0ff; /* Цвет фона выбранного элемента */
+    selection-color: #333;          /* Цвет текста выбранного элемента */
+    font-size: 16px;                /* Размер шрифта элементов списка */
+}
+</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="comboBox_3">
+     <property name="geometry">
+      <rect>
+       <x>530</x>
+       <y>20</y>
+       <width>151</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QComboBox {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 8px 10px;               /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 16px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QComboBox:hover {
+    border: 1px solid #0078d7;       /* Цвет рамки при наведении */
+    background-color: #e6f0ff;       /* Цвет фона при наведении */
+}
+
+QComboBox:pressed {
+    border: 1px solid #005bb5;       /* Цвет рамки при нажатии */
+    background-color: #cce0ff;       /* Цвет фона при нажатии */
+}
+
+QComboBox:disabled {
+    border: 1px solid #aaa;          /* Цвет рамки при отключенной кнопке */
+    background-color: #f0f0f0;       /* Цвет фона при отключенной кнопке */
+    color: #888;                     /* Цвет текста при отключенной кнопке */
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 25px;                    /* Ширина стрелки выпадающего списка */
+    border-left: 1px solid #ccc;    /* Линия слева от стрелки */
+}
+
+QComboBox::down-arrow {
+    image: url(down_arrow_icon.png); /* Иконка стрелки выпадающего списка */
+}
+
+QComboBox QAbstractItemView {
+    border: 1px solid #ccc;         /* Цвет рамки выпадающего списка */
+    background-color: #fff;         /* Цвет фона выпадающего списка */
+    selection-background-color: #e6f0ff; /* Цвет фона выбранного элемента */
+    selection-color: #333;          /* Цвет текста выбранного элемента */
+    font-size: 16px;                /* Размер шрифта элементов списка */
+}
+</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="pushButton">
+     <property name="geometry">
+      <rect>
+       <x>730</x>
+       <y>20</y>
+       <width>121</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    border: 1px solid #ccc;          /* Цвет рамки */
+    border-radius: 5px;              /* Радиус закругления углов */
+    padding: 5px 10px;               /* Внутренние отступы */
+    background-color: #f9f9f9;       /* Цвет фона */
+    font-size: 14px;                 /* Размер шрифта */
+    color: #333;                     /* Цвет текста */
+}
+
+QPushButton:hover {
+    border: 1px solid #0078d7;       /* Цвет рамки при наведении */
+    background-color: #e6f0ff;       /* Цвет фона при наведении */
+}
+
+QPushButton:pressed {
+    border: 1px solid #005bb5;       /* Цвет рамки при нажатии */
+    background-color: #cce0ff;       /* Цвет фона при нажатии */
+}
+
+QPushButton:disabled {
+    border: 1px solid #aaa;          /* Цвет рамки при отключенной кнопке */
+    background-color: #f0f0f0;       /* Цвет фона при отключенной кнопке */
+    color: #888;                     /* Цвет текста при отключенной кнопке */
+}
+</string>
+     </property>
+     <property name="text">
+      <string>Применить</string>
+     </property>
+    </widget>
+    <widget class="QScrollArea" name="scrollArea">
+     <property name="geometry">
+      <rect>
+       <x>30</x>
+       <y>70</y>
+       <width>821</width>
+       <height>451</height>
+      </rect>
+     </property>
+     <property name="widgetResizable">
+      <bool>true</bool>
+     </property>
+     <widget class="QWidget" name="scrollAreaWidgetContents">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>819</width>
+        <height>449</height>
+       </rect>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>913</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
